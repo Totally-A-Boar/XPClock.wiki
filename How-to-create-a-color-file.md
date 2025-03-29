@@ -1,4 +1,6 @@
 # I want to create a cool gradient color. How do I do it?
+In 1.5, Windows XP compatibility with this feature was broken. Files have to have a file name, so .color was not valid in Windows XP. 1.6 fixed this by letting the user select a custom file and using the file extension `.col`.
+
 To create a custom color file, first, create a file with the extension `.col`. It can have any name, but it has to be formatted like this:
 
 ![example1](https://github.com/Totally-A-Boar/XPClock/blob/main/assets/examplecolfile.png)
