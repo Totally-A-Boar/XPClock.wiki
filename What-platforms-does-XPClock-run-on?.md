@@ -12,7 +12,7 @@ Windows 10:
 ![Win10](https://github.com/Totally-A-Boar/XPClock/blob/main/assets/Win10.png)
 
 Windows 8/8.1:
-It probably works, but I don't have a Windows 8/8.1 ISO to test it.
+![Win8](https://github.com/Totally-A-Boar/XPClock/blob/main/assets/Win8.png)
 
 Windows 7:
 ![Win7](https://github.com/Totally-A-Boar/XPClock/blob/main/assets/Win7.png)
